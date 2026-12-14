@@ -8,6 +8,13 @@ I enjoy building useful tools and exploring streaming APIs, observable systems, 
 
 [LinkedIn](https://www.linkedin.com/in/zexin-archer-li/) · [Public repositories](https://github.com/Archer-Li?tab=repositories)
 
+## Featured projects
+
+| Project | What it does | Try it |
+| :--- | :--- | :--- |
+| [Agentic Butler](https://github.com/Archer-Li/agentic-butler) | A local companion for Codex and Claude Code that keeps project lessons and workflow suggestions in one review queue. | [Walkthrough](https://archer-li.github.io/agentic-butler/) |
+| [Pocket Coach](https://github.com/Archer-Li/pocket-coach) | A drop-in prompt that turns your AI chat into a fitness coach for meal tracking, workouts, and goal-based feedback. | [English demo](https://archer-li.github.io/pocket-coach/en.html) · [中文演示](https://archer-li.github.io/pocket-coach/) |
+
 ## Interests
 
 - **Platform infrastructure** — Nginx/OpenResty proxies, streaming APIs, reusable middleware, and secure service access.
